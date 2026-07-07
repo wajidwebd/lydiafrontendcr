@@ -1,0 +1,279 @@
+/* ========================
+   Layout & Typography
+   ======================== */
+.view-container {
+  padding: 40px 20px;
+}
+
+.app-header {
+  text-align: center; /* Centers the main heading */
+  margin-bottom: 40px;
+}
+
+.app-title {
+  color: #fc8019;
+  font-size: 3rem;
+  font-weight: 900;
+  letter-spacing: -1px;
+}
+
+.app-subtitle {
+  color: #686b78;
+  font-size: 1.1rem;
+  margin-top: 5px;
+  font-weight: 500;
+}
+
+.deliveries-header {
+  text-align: center; /* Centers the Active Deliveries heading */
+  margin-bottom: 30px;
+}
+
+.orders-title {
+  color: #3d4152;
+  font-size: 2rem;
+  font-weight: 800;
+}
+
+.loading-text {
+  color: #686b78;
+  text-align: center;
+  width: 100%;
+}
+
+/* ========================
+   Form Styling
+   ======================== */
+.form-container {
+  background-color: #ffffff;
+  padding: 30px;
+  border-radius: 16px;
+  margin: 0 auto 50px auto;
+  max-width: 500px;
+  box-shadow: 0 8px 30px rgba(0, 0, 0, 0.08);
+}
+
+.form-title {
+  font-weight: 800;
+  text-align: center;
+  font-size: 1.8rem;
+  color: #3d4152;
+  margin-bottom: 25px;
+}
+
+.order-form {
+  display: flex;
+  flex-direction: column;
+  gap: 15px; 
+}
+
+.input-row {
+  display: flex;
+  gap: 15px;
+}
+
+.input-field {
+  width: 100%;
+  padding: 14px;
+  border-radius: 8px;
+  border: 1px solid #d4d5d9;
+  background-color: #fff;
+  color: #282c3f;
+  font-size: 1rem;
+  font-weight: 500;
+  outline: none;
+  font-family: inherit;
+  transition: all 0.2s ease;
+}
+
+.input-field:focus {
+  border-color: #fc8019;
+  box-shadow: 0 0 0 1px #fc8019;
+}
+
+.qty-input {
+  flex: 1;
+}
+
+.category-input {
+  flex: 2;
+}
+
+.submit-btn {
+  background-color: #fc8019;
+  color: #fff;
+  padding: 16px;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  font-weight: bold;
+  font-size: 1.1rem;
+  margin-top: 10px;
+  text-transform: uppercase;
+  transition: transform 0.2s, opacity 0.2s;
+}
+
+.submit-btn:hover {
+  transform: translateY(-2px);
+  opacity: 0.95;
+}
+
+/* ========================
+   Modern 3-Column Order Cards
+   ======================== */
+.orders-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr); /* STRICTLY 3 IN A ROW */
+  gap: 30px;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.order-card {
+  background-color: #fff;
+  border-radius: 16px;
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.08); /* Soft modern shadow */
+  border: 1px solid #f0f0f0;
+  display: flex;
+  flex-direction: column;
+  overflow: hidden; /* Clips the image cleanly inside the borders */
+  transition: transform 0.2s ease;
+}
+
+.order-card:hover {
+  transform: translateY(-5px); /* Hover lift effect */
+}
+
+/* Constrains the image beautifully */
+.image-container {
+  position: relative;
+  width: 100%;
+  height: 220px;
+}
+
+.food-image {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.card-content {
+  padding: 20px;
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+}
+
+.dish-name {
+  color: #282c3f;
+  font-size: 1.5rem;
+  font-weight: 800;
+  margin-bottom: 5px;
+}
+
+.restaurant-name {
+  color: #686b78;
+  font-size: 0.95rem;
+  font-weight: 500;
+  margin-bottom: 15px;
+}
+
+.quantity-box {
+  background-color: #f9f9f9;
+  padding: 10px 15px;
+  border-radius: 8px;
+  margin-top: 5px;
+}
+
+.quantity-box p {
+  font-size: 1rem;
+  color: #3d4152;
+  font-weight: 600;
+  margin: 0;
+}
+
+.quantity-box span {
+  color: #fc8019;
+  font-size: 1.1rem;
+}
+
+/* Modern Floating Badges */
+.category-badge {
+  position: absolute;
+  top: 15px;
+  right: 15px;
+  padding: 6px 12px;
+  border-radius: 8px;
+  font-size: 0.8rem;
+  font-weight: 800;
+  text-transform: uppercase;
+  background-color: #ffffff;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.15);
+}
+
+.veg {
+  color: #0f8a65;
+  border-left: 4px solid #0f8a65;
+}
+.non-veg {
+  color: #e43b4f;
+  border-left: 4px solid #e43b4f;
+}
+.dessert {
+  color: #f2bd27;
+  border-left: 4px solid #f2bd27;
+}
+
+/* ========================
+   Action Buttons (No more gray boxes!)
+   ======================== */
+.btn-group {
+  display: flex;
+  gap: 15px;
+  margin-top: 25px;
+}
+
+.action-btn {
+  flex: 1;
+  padding: 12px;
+  border-radius: 8px;
+  cursor: pointer;
+  font-size: 0.9rem;
+  font-weight: 800;
+  text-transform: uppercase;
+  transition: all 0.2s;
+  border: none;
+}
+
+/* Soft colored buttons that fill with solid color on hover */
+.edit-btn {
+  background-color: #e5f3ef;
+  color: #0f8a65;
+}
+.edit-btn:hover {
+  background-color: #0f8a65;
+  color: #fff;
+}
+
+.delete-btn {
+  background-color: #fcebea;
+  color: #e43b4f;
+}
+.delete-btn:hover {
+  background-color: #e43b4f;
+  color: #fff;
+}
+
+/* Responsive design so it doesn't break on smaller screens */
+@media (max-width: 950px) {
+  .orders-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 650px) {
+  .orders-grid {
+    grid-template-columns: 1fr;
+  }
+}
